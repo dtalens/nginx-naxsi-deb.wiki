@@ -1,2 +1,2 @@
 # Welcome to the nginx-naxsi-deb wiki!
-You can consult this post for more information (in català): [Com augmentar la seguretat d’un servidor NGINX en ubuntu 18.04](https://dtalens.com/2019/11/09/com-augmentar-la-seguretat-dun-servidor-nginx-en-ubuntu-18-04/) Google translator is your friend.
+You can consult this post for more information (in català): [Com augmentar la seguretat d’un servidor NGINX en ubuntu 18.04](https://dtalens.com/2019/11/09/com-augmentar-la-seguretat-dun-servidor-nginx-en-ubuntu-18-04/). Google translator is your friend.
